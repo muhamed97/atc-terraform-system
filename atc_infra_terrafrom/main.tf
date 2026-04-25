@@ -22,7 +22,7 @@ resource "github_branch_protection" "atc_main_protection" {
   repository_id = github_repository.atc_terraform_project.node_id
   pattern       = "main"
 
-  enforce_admins = true
+  enforce_admins = false
 
   required_pull_request_reviews {
     required_approving_review_count = 1
